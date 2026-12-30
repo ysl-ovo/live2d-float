@@ -1,0 +1,148 @@
+{
+  "suite_name": "live2d-float-gt-synthetic-v1",
+  "bg_mode": "clean",
+  "timestamp": "2026-12-27 14:11:40",
+  "passed": false,
+  "aggregate": {
+    "avg_mad": 0.00504,
+    "avg_dtssd_rms": 0.03438,
+    "avg_true_hole_pct": 0.207,
+    "avg_true_leak_pct": 0.18
+  },
+  "results": [
+    {
+      "id": "GT1_light_clash",
+      "name": "GT1: 浅粉极简 + Hiyori(白衣细发丝) 极限浅色撞色",
+      "model": "Hiyori",
+      "bg_used": "T1_light_22748536_bg.jpg",
+      "status": "FAIL",
+      "reasons": [
+        "dtSSD=0.0292>0.008"
+      ],
+      "mad": 0.00471,
+      "sad": 2.04,
+      "hair_edge_mad": 0.10031,
+      "dtssd_rms": 0.02921,
+      "dtssd_paper": 3.6958,
+      "true_hole_pct": 0.044,
+      "max_true_hole_pct": 0.087,
+      "true_leak_pct": 0.039,
+      "max_true_leak_pct": 0.078,
+      "fg_p50_ms": 17.8,
+      "fg_p95_ms": 24.84,
+      "device": "NPU+GL720p(11Hz·背景融合)"
+    },
+    {
+      "id": "GT2_anime_room",
+      "name": "GT2: 精细二次元室内 + Mao(大帽亮发丝缎带)",
+      "model": "Mao",
+      "bg_used": "T2_room_30655190_bg.jpg",
+      "status": "FAIL",
+      "reasons": [
+        "dtSSD=0.0466>0.008",
+        "REG:fg_p50 12.4800->17.2328(+4.7528)"
+      ],
+      "mad": 0.00397,
+      "sad": 1.734,
+      "hair_edge_mad": 0.09535,
+      "dtssd_rms": 0.04663,
+      "dtssd_paper": 9.5042,
+      "true_hole_pct": 0.135,
+      "max_true_hole_pct": 1.641,
+      "true_leak_pct": 0.079,
+      "max_true_leak_pct": 0.174,
+      "fg_p50_ms": 17.23,
+      "fg_p95_ms": 25.42,
+      "device": "NPU+GL720p(10Hz·背景融合)"
+    },
+    {
+      "id": "GT3_dark_clash",
+      "name": "GT3: 暗室深墙 + Natori(纯黑发深西装) 极限暗色撞色",
+      "model": "Natori",
+      "bg_used": "T5_dark_1684998_bg.jpg",
+      "status": "FAIL",
+      "reasons": [
+        "dtSSD=0.0100>0.008"
+      ],
+      "mad": 0.00688,
+      "sad": 3.1,
+      "hair_edge_mad": 0.17837,
+      "dtssd_rms": 0.00999,
+      "dtssd_paper": 0.4504,
+      "true_hole_pct": 0.382,
+      "max_true_hole_pct": 0.461,
+      "true_leak_pct": 0.399,
+      "max_true_leak_pct": 0.484,
+      "fg_p50_ms": 18.4,
+      "fg_p95_ms": 21.15,
+      "device": "NPU+GL720p(11Hz·背景融合)"
+    },
+    {
+      "id": "GT4_fast_motion",
+      "name": "GT4: 深蓝星空 + Haru(长发大幅快速摆头) 零滞后压力",
+      "model": "Haru",
+      "bg_used": "T3_star_21752762_bg.jpg",
+      "status": "FAIL",
+      "reasons": [
+        "dtSSD=0.0511>0.008",
+        "REG:fg_p50 11.8600->16.3784(+4.5184)"
+      ],
+      "mad": 0.00487,
+      "sad": 2.127,
+      "hair_edge_mad": 0.08717,
+      "dtssd_rms": 0.05105,
+      "dtssd_paper": 11.3908,
+      "true_hole_pct": 0.11,
+      "max_true_hole_pct": 0.236,
+      "true_leak_pct": 0.13,
+      "max_true_leak_pct": 0.277,
+      "fg_p50_ms": 16.38,
+      "fg_p95_ms": 18.79,
+      "device": "NPU+GL720p(11Hz·背景融合)"
+    },
+    {
+      "id": "GT5_micro_shake",
+      "name": "GT5: 暗室1.5px镜头呼吸微动 + Hiyori 抗微动压力",
+      "model": "Hiyori",
+      "bg_used": "T5_dark_1684998_bg.jpg",
+      "status": "FAIL",
+      "reasons": [
+        "dtSSD=0.0269>0.008"
+      ],
+      "mad": 0.00324,
+      "sad": 1.462,
+      "hair_edge_mad": 0.07248,
+      "dtssd_rms": 0.0269,
+      "dtssd_paper": 3.2622,
+      "true_hole_pct": 0.025,
+      "max_true_hole_pct": 0.042,
+      "true_leak_pct": 0.059,
+      "max_true_leak_pct": 0.105,
+      "fg_p50_ms": 18.7,
+      "fg_p95_ms": 21.78,
+      "device": "NPU+GL720p(11Hz·背景融合)"
+    },
+    {
+      "id": "GT6_overlay_text",
+      "name": "GT6: 暗木歌回 + Haru + 飘尘光粒与滚动歌词干扰",
+      "model": "Haru",
+      "bg_used": "T4_cafe_31368705_bg.jpg",
+      "status": "FAIL",
+      "reasons": [
+        "dtSSD=0.0425>0.008"
+      ],
+      "mad": 0.00654,
+      "sad": 3.049,
+      "hair_edge_mad": 0.08687,
+      "dtssd_rms": 0.04248,
+      "dtssd_paper": 8.4205,
+      "true_hole_pct": 0.546,
+      "max_true_hole_pct": 0.747,
+      "true_leak_pct": 0.377,
+      "max_true_leak_pct": 0.482,
+      "fg_p50_ms": 16.4,
+      "fg_p95_ms": 18.84,
+      "device": "NPU+GL720p(11Hz·背景融合)"
+    }
+  ]
+}

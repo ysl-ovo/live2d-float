@@ -1,0 +1,146 @@
+{
+  "suite_name": "live2d-float-gt-synthetic-v1",
+  "description": "免费官方 Live2D 模型 (Hiyori/Mao/Natori/Haru) + 真实 B 站直播背景 + H.264 4500kbps YUV420 压缩像素级真值评测集",
+  "fps": 30,
+  "num_frames": 100,
+  "default_eval_window": [
+    15,
+    75
+  ],
+  "default_thresholds": {
+    "mad_max": 0.015,
+    "dtssd_max": 0.008,
+    "true_hole_pct_max": 1.2,
+    "true_leak_pct_max": 1.0,
+    "fg_p50_ms_max": 24.0
+  },
+  "regression_tolerance": {
+    "mad_delta": 0.002,
+    "dtssd_delta": 0.0015,
+    "true_hole_pct_delta": 0.35,
+    "true_leak_pct_delta": 0.35,
+    "fg_p50_ms_delta": 3.0
+  },
+  "scenes": [
+    {
+      "id": "GT1_light_clash",
+      "name": "GT1: 浅粉极简 + Hiyori(白衣细发丝) 极限浅色撞色",
+      "model": "Hiyori",
+      "video": "benchmarks/gt_data/scenes/GT1_light_clash.mp4",
+      "gt_alpha": "benchmarks/gt_data/scenes/GT1_light_clash_gt_alpha.npz",
+      "clean_bg": "samples/clean_bgs/T1_light_22748536_bg.jpg",
+      "roi": [
+        0.06,
+        0.06,
+        0.5,
+        0.94
+      ],
+      "anchor": [
+        0.5,
+        0.58
+      ],
+      "micro_shake_px": 0.0,
+      "has_overlay": false
+    },
+    {
+      "id": "GT2_anime_room",
+      "name": "GT2: 精细二次元室内 + Mao(大帽亮发丝缎带)",
+      "model": "Mao",
+      "video": "benchmarks/gt_data/scenes/GT2_anime_room.mp4",
+      "gt_alpha": "benchmarks/gt_data/scenes/GT2_anime_room_gt_alpha.npz",
+      "clean_bg": "samples/clean_bgs/T2_room_30655190_bg.jpg",
+      "roi": [
+        0.22,
+        0.04,
+        0.64,
+        0.96
+      ],
+      "anchor": [
+        0.5,
+        0.58
+      ],
+      "micro_shake_px": 0.0,
+      "has_overlay": false
+    },
+    {
+      "id": "GT3_dark_clash",
+      "name": "GT3: 暗室深墙 + Natori(纯黑发深西装) 极限暗色撞色",
+      "model": "Natori",
+      "video": "benchmarks/gt_data/scenes/GT3_dark_clash.mp4",
+      "gt_alpha": "benchmarks/gt_data/scenes/GT3_dark_clash_gt_alpha.npz",
+      "clean_bg": "samples/clean_bgs/T5_dark_1684998_bg.jpg",
+      "roi": [
+        0.3,
+        0.06,
+        0.52,
+        0.94
+      ],
+      "anchor": [
+        0.5,
+        0.58
+      ],
+      "micro_shake_px": 0.0,
+      "has_overlay": false
+    },
+    {
+      "id": "GT4_fast_motion",
+      "name": "GT4: 深蓝星空 + Haru(长发大幅快速摆头) 零滞后压力",
+      "model": "Haru",
+      "video": "benchmarks/gt_data/scenes/GT4_fast_motion.mp4",
+      "gt_alpha": "benchmarks/gt_data/scenes/GT4_fast_motion_gt_alpha.npz",
+      "clean_bg": "samples/clean_bgs/T3_star_21752762_bg.jpg",
+      "roi": [
+        0.3,
+        0.04,
+        0.64,
+        0.96
+      ],
+      "anchor": [
+        0.5,
+        0.58
+      ],
+      "micro_shake_px": 0.0,
+      "has_overlay": false
+    },
+    {
+      "id": "GT5_micro_shake",
+      "name": "GT5: 暗室1.5px镜头呼吸微动 + Hiyori 抗微动压力",
+      "model": "Hiyori",
+      "video": "benchmarks/gt_data/scenes/GT5_micro_shake.mp4",
+      "gt_alpha": "benchmarks/gt_data/scenes/GT5_micro_shake_gt_alpha.npz",
+      "clean_bg": "samples/clean_bgs/T5_dark_1684998_bg.jpg",
+      "roi": [
+        0.3,
+        0.06,
+        0.52,
+        0.94
+      ],
+      "anchor": [
+        0.5,
+        0.58
+      ],
+      "micro_shake_px": 1.5,
+      "has_overlay": false
+    },
+    {
+      "id": "GT6_overlay_text",
+      "name": "GT6: 暗木歌回 + Haru + 飘尘光粒与滚动歌词干扰",
+      "model": "Haru",
+      "video": "benchmarks/gt_data/scenes/GT6_overlay_text.mp4",
+      "gt_alpha": "benchmarks/gt_data/scenes/GT6_overlay_text_gt_alpha.npz",
+      "clean_bg": "samples/clean_bgs/T4_cafe_31368705_bg.jpg",
+      "roi": [
+        0.26,
+        0.04,
+        0.6,
+        0.96
+      ],
+      "anchor": [
+        0.5,
+        0.58
+      ],
+      "micro_shake_px": 0.0,
+      "has_overlay": true
+    }
+  ]
+}

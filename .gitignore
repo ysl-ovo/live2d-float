@@ -1,0 +1,43 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Local runtime config (may contain Bilibili cookie or local paths)
+config.json
+
+# Large AI model weights & OpenVINO compiled caches (auto-downloaded)
+models/
+
+# Local recorded test videos & extracted frames
+test_scenes/
+test_static_scenes/
+test_live_scenes/
+test_1727071052/
+*.mp4
+*.flv
+*.mkv
+
+# Local temporary captured/generated sample images
+samples/*_npu_bg_*.png
+samples/*_raw_*.png
+samples/nano3_bgs/
+
+# Benchmark generated artifacts & downloaded Live2D GT assets
+benchmarks/out/
+benchmarks/gt_data/
+eval_dataset/
+eval_dataset_holdout/
+
+# Portable release bundled binaries
+tools/uv.exe
+
+# Local promotional video & raw assets
+promo/
+

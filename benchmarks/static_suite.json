@@ -1,0 +1,74 @@
+{
+  "suite_name": "live2d-float-npu-static-v1",
+  "description": "五种典型固定背景（浅粉极简/精细室内插画/深蓝星空大位移/暗木歌回飘尘歌词/暗室微动镜头）60帧防回归黄金评测集",
+  "default_eval_window": [15, 75],
+  "default_thresholds": {
+    "max_core_hole_pct": 1.2,
+    "max_bg_leak_pct": 1.2,
+    "max_static_flicker_pct": 0.45,
+    "max_edge_osc_pct": 0.35,
+    "max_halo_pct": 1.6,
+    "max_faint_pct": 0.8,
+    "max_fg_p50_ms": 24.0
+  },
+  "regression_tolerance": {
+    "core_hole_pct": 0.25,
+    "bg_leak_pct": 0.30,
+    "static_flicker_pct": 0.12,
+    "edge_osc_pct": 0.10,
+    "halo_pct": 0.35,
+    "fg_p50_ms": 4.0
+  },
+  "scenes": [
+    {
+      "id": "T1_light_22748536",
+      "name": "T1: 浅粉极简+浅肤白衣+精细发丝流苏",
+      "video": "test_static_scenes/light_minimal_22748536.mp4",
+      "clean_bg": "samples/clean_bgs/T1_light_22748536_bg.jpg",
+      "roi": [0.00, 0.00, 0.50, 1.00],
+      "anchor": [0.50, 0.52],
+      "is_light_bg": true,
+      "focus_checks": ["发丝间隙闪烁", "浅肤白衣防穿孔", "右侧精细流苏保留"]
+    },
+    {
+      "id": "T2_room_30655190",
+      "name": "T2: 精细二次元室内插画+椅背黄毯+米白外套",
+      "video": "test_static_scenes/anime_room_30655190.mp4",
+      "clean_bg": "samples/clean_bgs/T2_room_30655190_bg.jpg",
+      "roi": [0.24, 0.02, 0.48, 0.98],
+      "anchor": [0.52, 0.55],
+      "is_light_bg": true,
+      "focus_checks": ["衣服完整性防缺块", "椅背黄毯零残留", "边缘防闪烁"]
+    },
+    {
+      "id": "T3_star_21752762",
+      "name": "T3: 深蓝星空夜景+纯白细发+大位移",
+      "video": "test_static_scenes/starry_blue_21752762.mp4",
+      "clean_bg": "samples/clean_bgs/T3_star_21752762_bg.jpg",
+      "roi": [0.22, 0.00, 0.62, 0.94],
+      "anchor": [0.52, 0.52],
+      "is_light_bg": false,
+      "focus_checks": ["大位移零拖影", "白发丝防毛刺", "零外圈虚影"]
+    },
+    {
+      "id": "T4_cafe_31368705",
+      "name": "T4: 暗木歌回咖啡厅+灰发撞墙+飘尘歌词",
+      "video": "test_static_scenes/dark_cafe_31368705.mp4",
+      "clean_bg": "samples/clean_bgs/T4_cafe_31368705_bg.jpg",
+      "roi": [0.45, 0.00, 0.47, 1.00],
+      "anchor": [0.52, 0.55],
+      "is_light_bg": false,
+      "focus_checks": ["头顶零秃洞", "垂发外沿暗灰丝不穿孔", "飘尘与飘入歌词零误抠"]
+    },
+    {
+      "id": "T5_dark_1684998",
+      "name": "T5: 暗室黑发撞暗墙+呼吸微动镜头(压力)",
+      "video": "test_static_scenes/dark_hair_1684998.mp4",
+      "clean_bg": "samples/clean_bgs/T5_dark_1684998_bg.jpg",
+      "roi": [0.25, 0.00, 0.63, 1.00],
+      "anchor": [0.50, 0.52],
+      "is_light_bg": false,
+      "focus_checks": ["黑发撞暗墙零破洞", "1-3px呼吸镜头微动零背景噪点"]
+    }
+  ]
+}
